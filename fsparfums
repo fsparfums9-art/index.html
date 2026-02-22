@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FS Parfums - Catálogo</title>
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+header {
+    padding: 30px 20px;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+p.subtitle {
+    color: #555;
+    margin-top: 0;
+}
+
+.section-title {
+    margin-top: 40px;
+    font-size: 22px;
+    border-bottom: 1px solid #ddd;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    padding: 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.product {
+    border: 1px solid #eee;
+    padding: 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.product:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.product h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+footer {
+    margin-top: 40px;
+    padding: 20px;
+    background: #f5f5f5;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>FS Parfums</h1>
+    <p class="subtitle">Revendedores Oficiais Brand Collection</p>
+</header>
+
+<h2 class="section-title">R$ 64,99</h2>
+<div class="products">
+    <div class="product">
+        <h3>005 - One Million</h3>
+        <div class="price">R$ 64,99</div>
+        <button onclick="window.location.href='https://wa.me/5517997838730'">Falar com Brayan</button>
+        <button onclick="window.location.href='https://wa.me/5517996756041'">Falar com Felipe</button>
+    </div>
+    <div class="product">
+        <h3>007 - Jadore</h3>
+        <div class="price">R$ 64,99</div>
+        <button onclick="window.location.href='https://wa.me/5517997838730'">Falar com Brayan</button>
+        <button onclick="window.location.href='https://wa.me/5517996756041'">Falar com Felipe</button>
+    </div>
+    <!-- Você pode duplicar esse bloco e trocar apenas o nome -->
+</div>
+
+<h2 class="section-title">R$ 69,99</h2>
+<div class="products">
+    <div class="product">
+        <h3>214 - Invictus Victory</h3>
+        <div class="price">R$ 69,99</div>
+        <button onclick="window.location.href='https://wa.me/5517997838730'">Falar com Brayan</button>
+        <button onclick="window.location.href='https://wa.me/5517996756041'">Falar com Felipe</button>
+    </div>
+</div>
+
+<footer>
+    © 2026 FS Parfums - Todos os direitos reservados
+</footer>
+
+</body>
+</html>
